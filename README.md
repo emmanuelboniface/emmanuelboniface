@@ -7,6 +7,7 @@
 ## What we're building
 
 - **QOSE (Qontra Orbital Simulation Environment)**: our first product. A browser-based platform for satellite and orbital simulation, analysis and collaboration. Nothing to install, real data only. Now in early access.
+- **Qontra-AXIOM**: our engineering knowledge assistant, in development.
 - **Six connected core systems**: MERIDIAN, FUSION, DataTwin, PSO, Intellect Systems and AUGUR, tied together by one architecture, QOIA.
 - **Born global**: designed from day one to operate across all 195 countries.
 
